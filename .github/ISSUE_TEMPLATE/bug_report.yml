@@ -1,0 +1,51 @@
+name: Bug 报告
+description: 反馈使用中遇到的问题
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 感谢反馈！请尽量提供完整信息以便复现。
+  - type: input
+    id: version
+    attributes:
+      label: ArcBox 版本
+      placeholder: 例如 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS 版本与芯片
+      placeholder: 例如 macOS 14.5 · Apple Silicon
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: 1. 打开…… 2. 选择…… 3. 观察到……
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际行为与错误信息
+      description: 请粘贴完整错误提示文本
+    validations:
+      required: true
+  - type: input
+    id: format
+    attributes:
+      label: 涉及的压缩格式
+      placeholder: 例如 ZIP、7z、RAR、tar.gz
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 最小的可复现压缩包（注意脱敏）、截图等

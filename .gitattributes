@@ -1,0 +1,10 @@
+# 文本换行统一为 LF
+* text=auto eol=lf
+
+# 脚本必须保持 LF，否则无法在 macOS 上执行
+*.sh text eol=lf
+
+# 二进制资源不做换行处理
+*.icns binary
+*.png binary
+*.dSYM binary

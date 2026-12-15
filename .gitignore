@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 构建产物
+dist/
+build/
+*.app
+*.dSYM/
+
+# Swift / Xcode
+.build/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+DerivedData/
+
+# 编辑器与临时文件
+.idea/
+.vscode/
+*.swp
+*~
+
+# 日志与临时文件
+*.log
